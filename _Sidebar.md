@@ -1,6 +1,6 @@
 # Inhoudsopgave
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
+* [Ideas & Concept](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept)
 * [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
