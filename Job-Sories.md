@@ -1,6 +1,6 @@
 # Job Stories voor een feature.
 
-### Inleiding
+
 
 Hier zijn vijf job stories voor mijn concept.
 
