@@ -14,5 +14,5 @@ Hier is een betere versie van de mindmap.
 ![Mindmap-Digitale-Versie](https://github.com/K3A101/Tech-matching-app/raw/main/images/hifi-mindmap.jpg)
 
 
-### Idee
+### Idee - Inspiratie om jurken te tekenen
 Als idee heb ik bedacht om een matching app te maken voor artiesten die opzoek zijn op inpiratie om jurken te tekenen. De gebruiker kiest wat voor soort jurken wilt hij zie met de benodigde eigenschappen. Op basis van de keuzes krijgt de gebruiker jurken afbeelding te zien. 
