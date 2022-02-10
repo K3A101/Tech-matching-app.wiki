@@ -7,7 +7,7 @@ Voor project tech gaan we werken aan de een matching app applicatie. Als onderst
 Voor het eerste gedeelte van project tech moet ik een feature voor de matching app ontwerpen bedenken.  Dit moet individueel gebeuren.  Ten eerste moet ik een concept bedenken. Op basis van de job stories moet ik een kiezen en een requirement list maken. Daarna moet ik een wireflow maken. 
 
 ### Mindmap
-
+![Mindmap schets](https://github.com/K3A101/Tech-matching-app/blob/main/images/mindmap.jpg)
 
 Hier is een betere versie van de mindmap.
 
