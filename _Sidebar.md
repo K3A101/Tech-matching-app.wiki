@@ -2,7 +2,7 @@
 ## Concept
 * [Ideas & Concept](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept)
 * [Job Stories](https://github.com/K3A101/Tech-matching-app/wiki/Job-Sories)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
+* [Requirements](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
