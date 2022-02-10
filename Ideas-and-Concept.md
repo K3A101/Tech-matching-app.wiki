@@ -11,7 +11,7 @@ Voor het eerste gedeelte van project tech moet ik een feature voor de matching a
 
 Hier is een betere versie van de mindmap.
 
-![Mindmap-Digitale-Versie](hifi-mindmap.jpg)
+![Mindmap-Digitale-Versie](https://github.com/K3A101/Tech-matching-app/raw/main/images/hifi-mindmap.jpg)
 
 
 ### Idee
