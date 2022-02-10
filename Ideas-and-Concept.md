@@ -8,7 +8,7 @@ Voor het eerste gedeelte van project tech moet ik een feature voor de matching a
 
 ### Mindmap
 
-![Mindmap-Schets](https://photos.google.com/photo/AF1QipN81DAXcpobsSRCbzR73UOYhLaTxpX2AHhla6ce)
+![Mind map schets](https://photos.google.com/photo/AF1QipN81DAXcpobsSRCbzR73UOYhLaTxpX2AHhla6ce)
 
 Hier is een betere versie van de mindmap.
 
