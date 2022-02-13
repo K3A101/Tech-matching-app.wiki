@@ -16,6 +16,16 @@ Hier is een betere versie van de mindmap.
 
 ### Idee - Inspiratie om jurken te tekenen
 Als idee heb ik bedacht om een matching app te maken voor artiesten die opzoek zijn op inspiratie om jurken te tekenen. De gebruiker kiest wat voor soort jurken wilt hij zien met de benodigde eigenschappen. Op basis van de keuzes krijgt de gebruiker jurken afbeelding te zien. Het doelgroep die ik wil gaan focussen zijn jonge kunstenaars die op zoek zijn  naar inspiratie om te tekenen. Een kenmerk van het doelgroep is dat kunstenaars zelf geleerd zijn die verschillende soorten kunststijlen maakt, zoals traditionele en digitale kunstwerken. Meestal gebruiken ze social media om hun werk te tonen.
+
+> Doelgroep: Jonge zelf geleerd kunstenaars die naar inspiratie zoekt om te tekenen.
+
+### Concurrentie
+Ik ging op zoek naar bestaande digitale producten die lijkt op mij eigen concept. De vraag die mij had geholpen is, wat doet een artiest om iets te tekenen, om inspiratie op te doen voor het tekenen. Het bekende websites hiervoor zijn:
+- Pinterest
+- Deviantart
+- [Line of action website](https://line-of-action.com/learn-to-draw)
+- Sketchdaily
+
  
 
 
