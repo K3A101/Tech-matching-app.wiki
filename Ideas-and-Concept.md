@@ -21,6 +21,7 @@ Als idee heb ik bedacht om een matching app te maken voor artiesten die opzoek z
 
 ### Inspiratie voor het concept
 ![Inspiration-wall](https://github.com/K3A101/Tech-matching-app/blob/main/images/inspiration-wall.jpg)
+Bron: Google images
 
 ### Concurrentie
 Ik ging op zoek naar bestaande digitale producten die lijkt op mij eigen concept. De vraag die mij had geholpen is, wat doet een artiest om iets te tekenen, om inspiratie op te doen voor het tekenen. Het bekende websites hiervoor zijn:
