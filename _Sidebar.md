@@ -1,5 +1,5 @@
 # Inhoudsopgave
-## Week 1: Concept 
+## Week  Concept 
 * [Ideas & Concept](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept)
 * [Job Stories](https://github.com/K3A101/Tech-matching-app/wiki/Job-Stories)
 * [Requirements](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst)
