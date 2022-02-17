@@ -10,3 +10,6 @@ In dit document komt alle onderdelen van het proces die ik heb meegemaakt. Van c
 Vakken die we krijgen erbij:
 - Front-end Development 2 
 - Back-end Development 
+
+Hier is een overzicht van wat ik per week had gedaan:
+ - [Mijn Proces](https://github.com/K3A101/Tech-matching-app/wiki/Proces)
