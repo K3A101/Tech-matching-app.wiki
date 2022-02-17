@@ -46,7 +46,7 @@ Ik heb de voorbeeld van youtube gebruikt. Een voorbeeld van enhancement. In de h
 #### **DLO Brightspace**
 
 
-![Youtube](https://github.com/K3A101/Tech-matching-app/raw/main/images/dlo.png)
+![DLO](https://github.com/K3A101/Tech-matching-app/raw/main/images/dlo-brightspace.png)
 
 Een andere voorbeeld die ik had gezocht is dlo. Het is een informatie bron voor de vakken. Een enhancement die er wordt gebruikt, is dat alle vakken visueel te zien zijn als thumbnails. Ik heb javascript uitgeschakeld en DLO werk helemaal niet, ik zag alleen maar een witte scherm. Dus DLO is afhankelijk van Javascript om te werken. 
 
