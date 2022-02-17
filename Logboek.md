@@ -137,3 +137,9 @@ Wat ik heb gedaan:
 - Server aangemaakt 
 - Npm packages geinstalleerd binnen de router. 
 - Server starten met script.
+
+**Geïntalleerde packages**
+- match-sorter - filteren
+- js-file downloader - to download files
+- clipboard.js - om dingen te kopieren
+- tooltip
