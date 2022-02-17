@@ -12,7 +12,7 @@ Een feature die ik ga uitwerken is de **carrousel** waarmee gebruikers door de m
 
 ### Carrousel voorbeelden
 
-![Voorbeeld 1](https://github.com/K3A101/Tech-matching-app/raw/main/images/carroussel-voorbeeld-1.jpg)
+![Voorbeeld 1](https://github.com/K3A101/Tech-matching-app/raw/main/images/carroussel-voorbeeld-1.png)
 
 ![Voorbeeld 2](https://github.com/K3A101/Tech-matching-app/raw/main/images/carrousel-vb-2.jpg)
 
