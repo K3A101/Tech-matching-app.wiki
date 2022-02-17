@@ -10,6 +10,13 @@ Voor de individuele opdracht moet ik een feauture gaan bedenken voor de matching
 
 Een feature die ik ga uitwerken is de **carrousel** waarmee gebruikers door de matches kan swipen of scrollen. In de feature wordt ook progressive enhancement toegepast. 
 
+### Carrousel voorbeelden
+
+![Voorbeeld 1](https://github.com/K3A101/Tech-matching-app/raw/main/images/carroussel-voorbeeld-1.jpg)
+
+![Voorbeeld 2](https://github.com/K3A101/Tech-matching-app/raw/main/images/carrousel-vb-2.jpg)
+
+
 **Prograssive enhancements** voor de carrousel:
 - Met knoppen/toets door de carrousel klikken/drukken
 - de afeelding vergroten
@@ -21,3 +28,7 @@ Een feature die ik ga uitwerken is de **carrousel** waarmee gebruikers door de m
 - Clipboard API
 - Fullscreen API
 - Eyedropper tool
+
+Bronnen:
+- [MDN Mozilla Web API's](https://developer.mozilla.org/en-US/docs/Web/API)
+
