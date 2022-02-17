@@ -19,7 +19,7 @@
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
 ## Client-side
 * [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Feature](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [Feature](https://github.com/K3A101/Tech-matching-app/wiki/Feature)
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
