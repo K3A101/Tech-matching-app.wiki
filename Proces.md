@@ -38,7 +38,7 @@ Voor front-end heb ik verschillende opdrachten gemaakt, waar ik naar verschillen
 #### **Youtube**
 
 
-![Youtube](https://github.com/K3A101/Tech-matching-app/raw/main/images/youtube-hover)
+![Youtube](https://github.com/K3A101/Tech-matching-app/raw/main/images/youtube-hover.png)
 
 Ik heb de voorbeeld van youtube gebruikt. Een voorbeeld van enhancement. In de homepagina van youtube kun je op de thumbnails van de videos, hoveren. De thumbanils wordt vergroot en er komt meer details erbij. Er word de property `transform: scale()` en de selector gebruikt. Wat nog gebeurt krijg je ook een gespeelde preview van de video. Zonder javascript werkt youtube prima.
 
