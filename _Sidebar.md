@@ -23,5 +23,5 @@
 
 ## Meta 
 * [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Logboek](https://github.com/K3A101/Tech-matching-app/wiki/Proces)
+* [Logboek](https://github.com/K3A101/Tech-matching-app/wiki/Logboek)
 * [Bronnen](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
