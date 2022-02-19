@@ -142,4 +142,15 @@ Wat ik heb gedaan:
 - match-sorter - filteren
 - js-file downloader - to download files
 - clipboard.js - om dingen te kopieren
-- tooltip
+- tooltip.
+
+---
+
+# Week 3
+
+## Project Tech
+
+**HTML Paginas maken**
+- Home pagina met de matches 
+- Profiel pagina met overzicht van alle opgeslagen pagina's
+- Detail pagina van een opgeslagen match pagina 
