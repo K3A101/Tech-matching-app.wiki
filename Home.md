@@ -13,3 +13,6 @@ Vakken die we krijgen erbij:
 
 Hier is een overzicht van wat ik per week had gedaan:
  - [Mijn Proces](https://github.com/K3A101/Tech-matching-app/wiki/Proces)
+
+Informatie over de Feature:
+- [Feature](https://github.com/K3A101/Tech-matching-app/wiki/Feature)
