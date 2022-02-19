@@ -38,7 +38,7 @@ Voor front-end heb ik verschillende opdrachten gemaakt, waar ik naar verschillen
 #### **Youtube**
 
 
-![Youtube](https://github.com/K3A101/Tech-matching-app/raw/main/images/youtube-hover.png)
+![Youtube](https://github.com/K3A101/Tech-matching-app/raw/assets/images/youtube-hover.png)
 
 Ik heb de voorbeeld van youtube gebruikt. Een voorbeeld van enhancement. In de homepagina van youtube kun je op de thumbnails van de videos, hoveren. De thumbanils wordt vergroot en er komt meer details erbij. Er word de property `transform: scale()` en de selector gebruikt. Wat nog gebeurt krijg je ook een gespeelde preview van de video. Zonder javascript werkt youtube prima.
 
@@ -46,7 +46,7 @@ Ik heb de voorbeeld van youtube gebruikt. Een voorbeeld van enhancement. In de h
 #### **DLO Brightspace**
 
 
-![DLO](https://github.com/K3A101/Tech-matching-app/raw/main/images/dlo-brightspace.png)
+![DLO](https://github.com/K3A101/Tech-matching-app/raw/main/assets/dlo-brightspace.png)
 
 Een andere voorbeeld die ik had gezocht is dlo. Het is een informatie bron voor de vakken. Een enhancement die er wordt gebruikt, is dat alle vakken visueel te zien zijn als thumbnails. Ik heb javascript uitgeschakeld en DLO werk helemaal niet, ik zag alleen maar een witte scherm. Dus DLO is afhankelijk van Javascript om te werken. 
 
