@@ -5,24 +5,20 @@ Voor het project tech ga ik een matching applicatie maken met behulp van html, C
 ## Concept
 Dit is een matching applicatie voor zelf geleerde kunstenaars die op zoek is naar inspiratie om jurken te tekenen. Op basis van de ingevoerde voorkeuren in een formulier krijg de gebruiker verschillende matches. 
 
-## Feature - Carrousel
-Voor de individuele opdracht moet ik een feauture gaan bedenken voor de matching applicatie. De feature is gebaseerd op een [job story](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst) en [enkele eisen](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst).
 
-Een feature die ik ga uitwerken is de **carrousel** waarmee gebruikers door de matches kan swipen of scrollen. In de feature wordt ook progressive enhancement toegepast. 
-
-### Carrousel voorbeelden
-
-![Voorbeeld 1](https://github.com/K3A101/Tech-matching-app/raw/main/images/carroussel-voorbeeld-1.png)
-
-![Voorbeeld 2](https://github.com/K3A101/Tech-matching-app/raw/main/images/carrousel-vb-2.jpg)
+## Feature
+Voor de individuele opdracht moet ik een feature gaan bedenken voor de matching applicatie. De feature is gebaseerd op een [job story](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst) en [enkele eisen](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst).
 
 
-**Prograssive enhancements** voor de carrousel:
+Wanneer de gebruiker een match heeft gevonden en opgeslagen in hun profiel kunnen ze de **afbeeldingen aanpassen** voor het tekenen. Bijvoorbeeld kleurcodes halen uit de afbeelding en afbeelding vergroten. Verder de layout wordt omgezet als een  **carrousel** waarmee gebruikers door de matches kan swipen of scrollen.
+
+**Progressive enhancements:**
 - Met knoppen/toets door de carrousel klikken/drukken
-- de afeelding vergroten
-- kleurpalette kopiëren
-- downloaden van de afbeeldding
-- details van de afbeelding weghalen.
+- De afeelding vergroten
+- Kleurpalette kopiëren.
+- Downloaden van de afbeeldding
+- Details van de afbeelding weghalen.
+
 
 **Web API's** die ik zou gebruiken zijn:
 - Clipboard API
