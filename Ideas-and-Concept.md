@@ -7,11 +7,11 @@ Voor project tech gaan we werken aan de een matching app applicatie. Als onderst
 Voor het eerste gedeelte van project tech moet ik een feature voor de matching app ontwerpen bedenken.  Dit moet individueel gebeuren.  Ten eerste moet ik een concept bedenken. Op basis van de job stories moet ik een kiezen en een requirement list maken. Daarna moet ik een wireflow maken. 
 
 ### Mindmap
-![Mindmap schets](https://github.com/K3A101/Tech-matching-app/blob/main/images/mindmap.jpg)
+![Mindmap schets](https://github.com/K3A101/Tech-matching-app/blob/main/assets/mindmap.jpg)
 
 Hier is een betere versie van de mindmap.
 
-![Mindmap-Digitale-Versie](https://github.com/K3A101/Tech-matching-app/raw/main/images/hifi-mindmap.jpg)
+![Mindmap-Digitale-Versie](https://github.com/K3A101/Tech-matching-app/raw/main/assets/hifi-mindmap.jpg)
 
 
 ### Idee - Inspiratie om jurken te tekenen
@@ -20,7 +20,7 @@ Als idee heb ik bedacht om een matching app te maken voor artiesten die opzoek z
 > Doelgroep: Jonge zelf geleerd kunstenaars die naar inspiratie zoekt om te tekenen.
 
 ### Inspiratie voor het concept
-![Inspiration-wall](https://github.com/K3A101/Tech-matching-app/blob/main/images/inspiration-wall.jpg)
+![Inspiration-wall](https://github.com/K3A101/Tech-matching-app/blob/main/assets/inspiration-wall.jpg)
 Bron: Google images
 
 ### Concurrentie
