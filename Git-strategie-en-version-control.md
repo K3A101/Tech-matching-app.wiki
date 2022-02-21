@@ -1,6 +1,7 @@
 # Git Strategie en Version control
 
 **Git it Opdracht**
+
 Als huiswerk heb ik een opdracht gedaan over de git version control en strategieën via de command line. Onderaan ga ik bespreken hoe ik commit bericht gaat schrijven en welke strategie gaat ik toepassen voor mijn eigen project.
 
 **Favoriete version control commands:**
