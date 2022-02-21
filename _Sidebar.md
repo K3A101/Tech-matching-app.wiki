@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/K3A101/Tech-matching-app/wiki/Job-Stories)
 * [Requirements](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst)
 * [Interface](https://github.com/K3A101/Tech-matching-app/wiki/Interface)
-* [App Huisstijl](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [App Huisstijl](https://github.com/K3A101/Tech-matching-app/wiki/Interface#huisstijl-voor-de-matching-applicatie)
 
 ## Configuration
 * [Version Control](https://github.com/K3A101/Tech-matching-app/wiki/Git-strategie-en-version-control)
