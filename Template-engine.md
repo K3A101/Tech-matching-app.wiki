@@ -8,10 +8,10 @@ Beide engines zijn makkelijk te gebruiken en schrijven. Daaro had ik twee van he
 
 ## Pug Template engine
 
-**Stap 1: Pug package geïnstalleerd.**
+### **Stap 1: Pug package geïnstalleerd.**
 `npm install pug --save`
 
-**Stap 2: pug inzetten in applicatie.**
+### **Stap 2: pug inzetten in applicatie.**
 Ik heb en view engine gezet.
 
 ```javascript
@@ -22,11 +22,11 @@ app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'pug');
 ```
 
-**Stap 3: Views bestand map gemaakt.**
+### **Stap 3: Views bestand map gemaakt.**
 Ik heb daarna een views bestand map in de root van de repository. In de bestand heb ik .pug bestanden gemaakt om simpele html te schrijven. 
 
 
-**Stap 4: Pug bestanden maken in views**
+### **Stap 4: Pug bestanden maken in views**
 Ik heb een index.pug bestand gemaakt en daarin heb ik een simpele versie van html geschreven.
 
 Voorbeeld:
@@ -41,7 +41,7 @@ html
         h1 Ik heb een pagina gemaakt 
 ```
 
-**Stap 5: Template engine in de server plaatsen.**
+### **Stap 5: Template engine in de server plaatsen.**
 Ik heb deze codes gebruikt 
 
 ```javascript
