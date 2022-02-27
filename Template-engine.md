@@ -12,7 +12,7 @@ Beide engines zijn makkelijk te gebruiken en schrijven. Daaro had ik twee van he
 `npm install pug --save`
 
 ### **Stap 2: pug inzetten in applicatie.**
-Ik heb en view engine gezet.
+Ik heb een view engine gezet.
 
 ```javascript
 const path = require('path');
