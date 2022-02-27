@@ -188,7 +188,7 @@ Als huiswerk heb ik een opdracht gedaan over de git version control en strategie
 ## Back end
 - Ik heb theorie gelezen met de artikelen Introducing Express on MDN, Express Routing guide en using templates engine with Express. 
 - Ik hen videos gekeken over Routing en Express
-- Ik heb een server geschreven met express in [server.js]()
+- Ik heb een server geschreven met express in [server.js](https://github.com/K3A101/Tech-matching-app/blob/main/server.js)
 - Heb ik een paar routes gemaakt in mijn server voor de matching applicatie
 - Ik heb een error handling gemaakt
 - Publiek bestand map gemaakt om static files te serveren.
