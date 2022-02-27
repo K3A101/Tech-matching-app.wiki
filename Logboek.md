@@ -184,3 +184,36 @@ Als huiswerk heb ik een opdracht gedaan over de git version control en strategie
 - Home pagina met de matches 
 - Profiel pagina met overzicht van alle opgeslagen pagina's
 - Detail pagina van een opgeslagen match pagina 
+
+## Back end
+- Ik heb theorie gelezen met de artikelen Introducing Express on MDN, Express Routing guide en using templates engine with Express. 
+- Ik hen videos gekeken over Routing en Express
+- Ik heb een server geschreven met express in [server.js]()
+- Heb ik een paar routes gemaakt in mijn server voor de matching applicatie
+- Ik heb een error handling gemaakt
+- Publiek bestand map gemaakt om static files te serveren.
+- Pug en Haml.js template engine geïnstalleerd.
+
+### Geschreven server
+
+```javascript
+const express = require('express'); //module express gebruiken
+const app = express(); //toevoegen aan applicatie
+const port = 3000; //op de port 3000
+
+//Route voor profielpagina's
+app.get('/profiel', (req, res) => {
+    res.send('Voor de profielpagina')
+});
+
+//een error komt als de route niet bestaat
+app.use((req, res, next) => {
+    res.status(404).send('Error 404: File not found')
+}); 
+
+//de server wordt gestart op port 3000
+app.listen(port, () => {
+    console.log(`Example app listening on port ${port}`)
+});
+
+```
