@@ -1,5 +1,3 @@
-# Template engines
-
 # Template engine 
 
 Met template engine kun je static template bestanden in mijn applicatie gebruiken.Ik heb twee template engines onderzocht namelijk:
