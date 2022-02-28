@@ -1,4 +1,4 @@
-# Feature
+# Feature -zoekopdracht
 # Tech-matching-app
 Voor het project tech ga ik een matching applicatie maken met behulp van html, CSS en Javascript. Het project heeft twee onderdelen, individueel en groepsopdracht. In dit README ga ik over mijn individuele project uitleggen. 
 
