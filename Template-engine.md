@@ -22,14 +22,14 @@ app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');
 ```
 
-**Stap 3: Views bestand map gemaakt.**
+### **Stap 3: Views bestand map gemaakt.**
 Ik heb daarna een views bestand map in de root van de repository. In de bestand heb ik .ejs bestanden gemaakt om simpele html te schrijven. 
 
 
-**Stap 4: ejs bestanden maken in views**
+### **Stap 4: ejs bestanden maken in views**
 Ik heb een index.ejs bestand gemaakt en daarin heb ik een html geschreven.
 
-**Stap 5: Template engine in de server plaatsen.**
+### **Stap 5: Template engine in de server plaatsen.**
 Ik heb deze codes gebruikt:
 
 ```javascript
