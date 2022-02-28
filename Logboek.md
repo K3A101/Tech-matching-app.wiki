@@ -20,6 +20,48 @@
 - server aangemaakt en dan dingen toevoegen
 - Packages runnen met node.js
 
+
+#### Boilerplate installeren
+- Installeren npm via terminal
+- installeren node
+
+```shell
+ npm init 
+#   of
+npm init --yes
+# Dit is de standard package.json structuur
+
+  "name": "my_package",
+  "description": "",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monatheoctocat/my_package.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/monatheoctocat/my_package/issues"
+  },
+  "homepage": "https://github.com/monatheoctocat/my_package"
+}
+
+```
+- packages installeren
+
+`npm install <package naam>`
+
+- Packages verwijderen
+
+`npm uninstall <package naam>`
+
+
+
+
 ### Front-end 
 
 - Theorie gelezen over javasript.
