@@ -8,6 +8,9 @@ Op de schermen zit er niet heel erg gedetailleerd. Het is gewoon bedoeld om te k
 
 > Hier is een [Miro Link](https://miro.com/app/board/uXjVOOeMBfI=/?invite_link_id=804729562952) om  de afbeeldingen beter te zien. 
 
+## Wireframe
+![Wreframe van Applicatie](https://github.com/K3A101/Tech-matching-app/blob/main/assets/hifi-wireframe.png)
+
 ## Huisstijl voor de Matching applicatie
 
 **Kleur pallette**
