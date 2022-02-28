@@ -1,18 +1,19 @@
-# Template engine 
+# Template engine - EJS
 
-Met template engine kun je static template bestanden in mijn applicatie gebruiken.Ik heb twee template engines onderzocht namelijk:
-- ejs
+Met template engine kan ik static template bestanden in mijn applicatie gebruiken. Ik heb twee template engines onderzocht namelijk:
+- Ejs
+- Pug
 
 ## Reden om ejs als template engine gekozen
-Beide engines zijn makkelijk te gebruiken en schrijven. Daaro had ik twee van hen gekozen. Verder heb ik de template engine pug geinstalleerd. Hieronder ga ik stap voor stap beschrijven wat ik heb gedaan met de template engine. 
+Het verschil tussen Ejs en Pug is de manier hoe je HTML schrijft. Bij Pug moet je een ander soort html schrijven dus je moet weer nieuwe taal leren. Terwijl bij ejs gebruik je gewoon html 5. Er is wel verandering. Je gebruikt Ejs tags `<% %>` om dynamische data in de server te plaatsen maar voor de rest moet je HTML gebruiken. Voor mij is het makkelijk om mijn applicatie te maken. Hieronder ga ik stap voor stap beschrijven wat ik heb gedaan met de template engine. 
 
 ## Ejs Template engine
 
-**Stap 1: ejs package geïnstalleerd.**
+### **Stap 1: ejs package geïnstalleerd.**
 `npm install ejs`
 
-**Stap 2: pug inzetten in applicatie.**
-Ik heb een view engine gezet.
+### **Stap 2: Ejs inzetten in applicatie.**
+Ik heb een view engine gezet in de server.
 
 ```javascript
 const path = require('path');
@@ -23,14 +24,14 @@ app.set('view engine', 'ejs');
 ```
 
 ### **Stap 3: Views bestand map gemaakt.**
-Ik heb daarna een views bestand map in de root van de repository. In de bestand heb ik .ejs bestanden gemaakt om simpele html te schrijven. 
+Ik heb daarna een views bestand map in de root van de repository gemaakt. In de bestand heb ik .ejs bestanden gemaakt om html te schrijven. 
 
 
 ### **Stap 4: ejs bestanden maken in views**
-Ik heb een index.ejs bestand gemaakt en daarin heb ik een html geschreven.
+Ik heb een index.ejs bestand gemaakt en daarin heb ik een html geschreven. Ik heb gewoon de html van matching applicatie gekopieerd.
 
 ### **Stap 5: Template engine in de server plaatsen.**
-Ik heb deze codes gebruikt:
+Ik heb ik heb de `render()` methode gebruikt:
 
 ```javascript
 app.get('/', (req, res) => {
@@ -39,11 +40,12 @@ app.get('/', (req, res) => {
 ```
 Ik heb de '/' home route  gemaakt en als respons de template index.ejs renderen via de server.
 
-## Maken dynamic data in views
+## Dynamische data maken in de template engines
 - Ik moet dan ejs tags gebruiken. `<% %>`
-Ik kreeg elke keer een error met de tags maar ik moets een extension for ejs downloaden. 
+     Ik kreeg elke keer een error met de tags maar ik moets een extension for ejs downloaden. 
+    [Hulpmiddel](https://stackoverflow.com/questions/59238175/visual-studio-code-isnt-recognising-ejs)
 
-- Output value. `<p> <%= variabele %> </p>
+- Output value. `<p> <%= variabele %> </p>`
 
 
 ### Passing data in views 
@@ -73,24 +75,18 @@ app.get('/match', (req, res) => {
 ```
 
 ## Partials
-Maak layout templates wanneer je codes weer hergebruiker bijvoorbeeld voor navigatie menu, footer, header, formulieren ect. Dan hoef je niet in elke views bestanden de codes copieren.  
+Met partials maak je layout templates voor de footer, header, navigatie menu, buttons, formulieren ect. Dit doe je wanneer je dezelfde codes weer hergebruiken in meerdere webpaginas. Een voordeel is dat je alleen de code moet aanpassen in de partials map bestand. Dan hoef je niet in elke views Ejs bestanden de codes kopïeren.  
 - maak een partials  map binnen views map
 - binnen de partials map maak je ejs bestanden met daarin html codes voor footer, header, forms, nav ect. Bijvoorbeeld nav.ejs, footer.ejs, header.ejs ect.
-- to import partials files binnen de ejs bestanden in views moet je function include gebruiken. `<%- include('./Partials/nav.ejs')  %> `
+- Om partials layout templates/ bestenden te importeren binnen de ejs bestanden in views moet je function `include()` gebruiken. `<%- include('./Partials/nav.ejs')  %> `
 - Dan hoef je alleen de navigatie code binnen de partials map aanpassen.
-- tags om include te gebruiken `<%-  %> `
+- Tags om include te gebruiken `<%-  %> `
 
-
-Css toegevoegd
-
-
-
-## Extras 
-Ik heb een layout.pug bestand gemaakt. Om de structuur te maken zodat ik niet elke keer de HTML moet schrijven.
 
 
 ### Links in template engine
-Als je wil linken tussen de ejs bestanden, hoef je allen de route path gebruiken 
+Als je wil linken tussen de ejs bestanden, hoef je allen de route path gebruiken.
+Als je links wil gebruiken binnen de template engine. 
 
 ```html
 <!-- In index.js -->
