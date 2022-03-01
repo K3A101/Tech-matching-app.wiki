@@ -82,6 +82,9 @@ npm init --yes
 
 Voor front-end heb ik verschillende opdrachten gemaakt, waar ik naar verschillende website ging om te kijken waar progressive enhancement werd toegepast.
 
+#### Wat is progressive enhancement ?
+Progessive enhacements zorgt ervoor dat de gebruikerservaring worden verhoogd. Door gebruikt te maken van client side javascript.Dus websites moet kunnen werken zonder javascript in oudere browsers. In nieuwere browsers kun je compontenten verhogen door met javascript om de gebruikers ervaring beter te maken.
+
 ### Voorbeelden:
 
 #### **Youtube**
