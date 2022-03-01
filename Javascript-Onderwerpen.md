@@ -7,7 +7,7 @@
 
 ---
 
-### **Progressive enhancement**
+## **Progressive enhancement**
 
 > The word progressive in progressive enhancement means creating a design that achieves a simpler-but-still-usable experience for users of older browsers and devices with limited capabilities, while at the same time being a design that progresses the user experience up to a more-compelling, fully-featured experience for users of newer browsers and devices with richer capabilities.
 **- Mozilla MDN**
