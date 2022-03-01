@@ -25,3 +25,10 @@ Als huiswerk heb ik een opdracht gedaan over de git version control en strategie
     ```
 
 # Mijn git strategie
+Ik heb een theorieen gelezen over welke strategie kan je gebruikengoog
+- Korte Commits schrijven
+- In het Nederlands blijven schrijven zodat het uniform blijft
+- In gebiedende wijs commits schrijven 
+- Project Tab gebruiken om een to do list bij te houden. 
+- Git log gebruiken
+- Back up maken via de branch.
