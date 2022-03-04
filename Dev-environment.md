@@ -7,7 +7,7 @@ Wat heb ik onderzocht zijn:
 - [Kleur themas voor de text editor](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#kleur-themas)
 - [Bestand iconen](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#bestand-iconen) 
 - [Extensies](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#extensies) 
-- [settings.json]()
+- [settings.json](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#settingjson)
 
 --- 
 
