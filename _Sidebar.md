@@ -8,7 +8,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/K3A101/Tech-matching-app/wiki/Git-strategie-en-version-control)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
+* [Text Editor](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment)
 * [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
 * [Linters en Formatters](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters)
