@@ -1,12 +1,12 @@
 # Linters en Formatters
 - [Wat zijn linters?](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#wat-zijn-linters-)
-- [Wat zijn formatters ?]()
-- [Voordelen]() 
-- [Configuratie bestanden voor linters]()
-- [Hoe heb ik linters geïnstalleerd ?]()
-- [Eslint]() 
-- [Stylelint]() 
-- [Linters]()
+- [Wat zijn formatters ?](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#wat-zijn-formatters-)
+- [Voordelen](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#voordelen) 
+- [Configuratie bestanden voor linters](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#configuratie-bestanden-voor-linters)
+- [Hoe heb ik linters geïnstalleerd ?](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#hoe-heb-ik-linters-ge%C3%AFnstalleerd-)
+- [Eslint](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#eslint) 
+- [Stylelint](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#stylelint) 
+- [Formatters](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#formatters)
 
 ## Wat zijn Linters ?
 Linters zorgt ervoor dat je weinig kans om logische fouten te maken. Het bekijk de code voor bugs en errors (*syntax*).
@@ -30,9 +30,9 @@ Voorbeeld:
 - .eslintrc
 - stylelint
 
-#### Hoe heb ik linters geïnstalleerd ?
+## Hoe heb ik linters geïnstalleerd ?
 
-#### ESlint
+### ESlint
 
 ##### **Stap 1: Eslint installeren**
 Ik ging naar [eslint.org](https://eslint.org/docs/user-guide/getting-started) om te kijken hoe je een eslint linter kan installeren. Ik heb de linter als eem npm package toegevoegd aan mijn applicatie met de volgende commando: 
@@ -81,7 +81,7 @@ module.exports = {
 
 ---
 
-#### Stylelint
+### Stylelint
 Ik heb ook een linter voor CSS geïnstaleerd. Die heet Stylelint. Ik heb linter gevonden op de website [Stylint](https://stylelint.io/user-guide/get-started/). In de documentatie stond hoe ik de linter kan installeren.
 
 ##### **Stap 1: Stylelint installeren**
