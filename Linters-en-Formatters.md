@@ -1,5 +1,5 @@
 # Linters en Formatters
-- [Wat zijn linters?]()
+- [Wat zijn linters?](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#wat-zijn-linters-)
 - [Wat zijn formatters ?]()
 - [Voordelen]() 
 - [Configuratie bestanden voor linters]()
