@@ -11,7 +11,7 @@
 * [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
 * [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
 * [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
+* [Linters en Formatters](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters)
 * [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
 
 ## Server-side
