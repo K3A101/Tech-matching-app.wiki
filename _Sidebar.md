@@ -1,10 +1,11 @@
 # Inhoudsopgave
 ## Concept 
-* [Ideas & Concept](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept)
+* [Ideegeneratie en concept](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept)
 * [Job Stories](https://github.com/K3A101/Tech-matching-app/wiki/Job-Stories)
-* [Requirements](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst)
+* [Eisen lijst](https://github.com/K3A101/Tech-matching-app/wiki/Requirements-lijst)
 * [Interface](https://github.com/K3A101/Tech-matching-app/wiki/Interface)
-* [App Huisstijl](https://github.com/K3A101/Tech-matching-app/wiki/Interface#huisstijl-voor-de-matching-applicatie)
+* [Applicatie Huisstijl](https://github.com/K3A101/Tech-matching-app/wiki/Interface#huisstijl-voor-de-matching-applicatie)
+*  [Het Feature](https://github.com/K3A101/Tech-matching-app/wiki/Feature)
 
 ## Configuration
 * [Version Control](https://github.com/K3A101/Tech-matching-app/wiki/Git-strategie-en-version-control)
@@ -17,9 +18,12 @@
 ## Server-side
 * [Templating engine](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine)
 * [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Opbouw Applicatie](https://github.com/K3A101/Tech-matching-app/wiki/Opbouw)
+
 ## Client-side
 * [JavaScript onderwerpen](https://github.com/K3A101/Tech-matching-app/wiki/Javascript-Onderwerpen)
-* [Feature](https://github.com/K3A101/Tech-matching-app/wiki/Feature)
+* [Web Api's](https://github.com/K3A101/Tech-matching-app/wiki/Feature)
+
 
 ## Meta 
 * [Feedback](https://github.com/K3A101/Tech-matching-app/wiki/Feedback)
