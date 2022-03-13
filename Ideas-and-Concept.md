@@ -3,11 +3,11 @@
 # Concept en Ideeen
 
 ## Inhoudsopgave
-- [Matching Applicatie]()
-- [Mind Map]()
-- [Idee]()
-- [Moodboard]()
-- [Concurrentie]()
+- [Matching Applicatie](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept#matching-app)
+- [Mind Map](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept#mindmap)
+- [Idee](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept#idee---inspiratie-om-jurken-te-tekenen)
+- [Moodboard](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept#moodboard-inspiratie-voor-het-concept)
+- [Concurrentie](https://github.com/K3A101/Tech-matching-app/wiki/Ideas-and-Concept#concurrentie)
 ---
 
 ## Inleiding 
