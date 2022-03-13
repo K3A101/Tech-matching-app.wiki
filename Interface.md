@@ -28,19 +28,19 @@ Voor de applicatie heb ik een mobiele  wireframe gemaakt. Maar later had ik geko
 
 ### Desktop Wireframe 
 Dit is de desktop versie wireframe die ik heb gemaakt voor de de app.Hier heb ik details weggehaald. 
-![Wireframe van Applicatie](../assets/wireframe-desktop-versie.png)
+![Wireframe van Applicatie](https://github.com/K3A101/Tech-matching-app/blob/main/assets/wireframe-desktop-versie.png)
 
-![Wireframe van Applicatie](../assets/wireframe-gebruiker-pagina.png)
+![Wireframe van Applicatie](https://github.com/K3A101/Tech-matching-app/blob/main/assets/wireframe-gebruiker-pagina.png)
 
 ## Huisstijl voor de Matching applicatie
 
-![Applicatie huisstijl](../assets/huisstijl.png)
+![Applicatie huisstijl](https://github.com/K3A101/Tech-matching-app/blob/main/assets/huisstijl.png)
 
 ---
 # Html pagina's 
 Het was de tijd om mijn wireframe om te zetten, in html paginas. Voor backend heb ik gebruikt gemaakt van template engine om de html via de server te sturen naar de client. Ik heb niet precies dezelfde huistijl gebruikt van de wireframe dus er is een kleine verschil. Ook is de layout anders. 
 
-Om het makkelijk voor mezelf te maken heb ik alles op een normale html en css bestand samengesteld en dan gekopieerd in de ejs template engine. Meer over ejs template engine [lees hier](). Ik heb drie pagina's gemaakt  uit de wireflow die noodzakelijk zijn voor de functionaliteit. Voor de functionaliteit is er een **formulier pagina** nodig waar de gebruiker voorkeuren kan kiezen. Een **homepagina** waar de resultaten getoond worden. En een **gebruikers profielpagina** met de opgeslagen matches van de gebruiker.
+Om het makkelijk voor mezelf te maken heb ik alles op een normale html en css bestand samengesteld en dan gekopieerd in de ejs template engine. Meer over ejs template engine [lees hier](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine). Ik heb drie pagina's gemaakt  uit de wireflow die noodzakelijk zijn voor de functionaliteit. Voor de functionaliteit is er een **formulier pagina** nodig waar de gebruiker voorkeuren kan kiezen. Een **homepagina** waar de resultaten getoond worden. En een **gebruikers profielpagina** met de opgeslagen matches van de gebruiker.
 
 ### Formulier pagina
 ![Formulier](https://github.com/K3A101/Tech-matching-app/blob/main/assets/homepagina-matching-applicatie.png)
