@@ -2,7 +2,7 @@
 - [Week 1](https://github.com/K3A101/Tech-matching-app/wiki/Logboek#week-1)
 - [Week 2](https://github.com/K3A101/Tech-matching-app/wiki/Logboek#week-2)
 - [Week 3](https://github.com/K3A101/Tech-matching-app/wiki/Logboek#week-3)
-- [Week 4]()
+- [Week 4](https://github.com/K3A101/Tech-matching-app/wiki/Logboek#week-4)
 
 ---
 
@@ -200,7 +200,7 @@ Wat ik heb gedaan:
 
 ---
 
-# Week 3
+## Week 3
 
 ## Project Tech
 
