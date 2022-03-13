@@ -1,12 +1,10 @@
 ## Inhoudsopgave
-- [Concept]()
-- [Feature]()
-- [Feature voor Server Side ]()
-- [Feature voor client Side]()
-- [Web Api's]()
-- [Clipboard Api]()
-- [Fullscreen Api]()
-- [Eyedropper Api]()
+- [Concept](https://github.com/K3A101/Tech-matching-app/wiki/Feature#concept)
+- [Feature](https://github.com/K3A101/Tech-matching-app/wiki/Feature#feature---zoekopdracht)
+- [Feature voor Server Side](https://github.com/K3A101/Tech-matching-app/wiki/Feature#feature-voor-server-side)
+- [Feature voor client Side](https://github.com/K3A101/Tech-matching-app/wiki/Feature#feature-voor-client-side)
+- [Web Api's](https://github.com/K3A101/Tech-matching-app/wiki/Feature#web-apis)
+
 
 ---
 
