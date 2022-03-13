@@ -39,7 +39,7 @@ De gebruikers moet een formulier invullen met de voorkeuren voor de jurk. En kri
     }
 
 ```
-Om meer over de database structuur te lezen moet u naar de [database pagina]() gaan.
+Om meer over de database structuur te lezen moet u naar de [database pagina](https://github.com/K3A101/Tech-matching-app/wiki/Database) gaan.
 
 ---
 ### Feature voor **Client Side**
