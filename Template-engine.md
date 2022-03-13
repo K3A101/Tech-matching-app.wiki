@@ -1,18 +1,30 @@
 # Template engine - EJS
 
-Met template engine kan ik static template bestanden in mijn applicatie gebruiken. Ik heb twee template engines onderzocht namelijk:
-- Ejs
-- Pug
+## Inhoudsopgave
+- [Waarom ejs template engine]()
+- [EJs Template engine toevoegen in de server]()
+- [Dynamische data maken in de template engines]()
+- [Template engine Partials]()
+- [Belangrijke tags van ejs]()
+- []()
 
-## Reden om ejs als template engine gekozen
-Het verschil tussen Ejs en Pug is de manier hoe je HTML schrijft. Bij Pug moet je een ander soort html schrijven dus je moet weer nieuwe taal leren. Terwijl bij ejs gebruik je gewoon html 5. Er is wel verandering. Je gebruikt Ejs tags `<% %>` om dynamische data in de server te plaatsen maar voor de rest moet je HTML gebruiken. Voor mij is het makkelijk om mijn applicatie te maken. Hieronder ga ik stap voor stap beschrijven wat ik heb gedaan met de template engine. 
+---
 
-## Ejs Template engine
+
+
+Met template engine kan ik static template bestanden in mijn applicatie gebruiken. De engine zort ervoor dat variabel van de server omgezet worden in dynamische data. Dus het wordt gecompiled als een statische HTML pagina. Het is handig om dan in HTML een pagina te maken.  Ik heb twee template engines onderzocht namelijk ejs en pug. Maar ik heb verder gewerkt met ejs engine.
+
+
+## Waarom ejs Template engine
+Het verschil tussen Ejs en Pug is de manier hoe je HTML schrijft. Bij Pug moet je een ander soort html schrijven dus je moet weer nieuwe taal leren, geen tijd voor. Terwijl bij ejs gebruik je gewoon html 5. Er is wel een kleine verandering. Je gebruikt Ejs tags `<% %>` om dynamische data vauit de server te plaatsen maar voor de rest moet je HTML gebruiken. Je kan ook stuk code linken vanuit een aparte bestand met de include functie.Voor mij is het makkelijk om mijn applicatie te maken. Hieronder ga ik stap voor stap beschrijven wat ik heb gedaan met de template engine. 
+
+## EJs Template engine toevoegen in de server
 
 ### **Stap 1: ejs package geïnstalleerd.**
 `npm install ejs`
 
 ### **Stap 2: Ejs inzetten in applicatie.**
+Om de template engine in de server toe te voegen. Met 
 Ik heb een view engine gezet in de server.
 
 ```javascript
@@ -74,13 +86,19 @@ app.get('/match', (req, res) => {
 
 ```
 
-## Partials
+## Template engine Partials
 Met partials maak je layout templates voor de footer, header, navigatie menu, buttons, formulieren ect. Dit doe je wanneer je dezelfde codes weer hergebruiken in meerdere webpaginas. Een voordeel is dat je alleen de code moet aanpassen in de partials map bestand. Dan hoef je niet in elke views Ejs bestanden de codes kopïeren.  
 - maak een partials  map binnen views map
 - binnen de partials map maak je ejs bestanden met daarin html codes voor footer, header, forms, nav ect. Bijvoorbeeld nav.ejs, footer.ejs, header.ejs ect.
 - Om partials layout templates/ bestenden te importeren binnen de ejs bestanden in views moet je function `include()` gebruiken. `<%- include('./Partials/nav.ejs')  %> `
 - Dan hoef je alleen de navigatie code binnen de partials map aanpassen.
 - Tags om include te gebruiken `<%-  %> `
+
+
+### In mijn partials
+In mijn partials heb ik aantal bestanden gemaakt die ik kan gebruiken voor de applictie.
+
+Ik heb een layout voor de header, de head en de footer.  Ik heb de head gebruikt zodra ik de algemene css bestand k kan plaatsen. Dan hoef ik niet bij elke pagina dezelfde stylesheets plaatsen. 
 
 
 
@@ -108,21 +126,18 @@ app.get('/voorkeuren', (req, res) => {
 ## Belangrijke tags van ejs
 - `<% %>` ejs tags 
 - `<%= %>` output value
-- `<%- %>`
+- `<%- %>`gebruik voor de require() function 
  
-
-### Bronnen
-- [Node.js Crash course Tutorial](https://youtu.be/yXEesONd_54)
-- [EJS github repository](https://github.com/mde/ejs)
 
 ---
 # Serve static file
-Niet alle bestanden wordt toegangleijk door de browsers en dat zijn static files. Die static bestanden ziijn bijvoorbeeld css, afbeeldingen, javscript. Om de browser toegang te krijgen aan de staische bestanden moet je aangeven welke bestand publiek zijn die zet je in de public bestand map.
+De template engine die ik heb gekozen kan je gewoon html schrijven. Maar de vraag wordt, hoe kan ik de HTML stijlen met css  in template engine. Want nu ben ik in de backend, html aan het schrijven dus je kan niet zo maar een css bestand maken en dan linken. Want de browser heeft geen toegang tot die bestanden. De bestanden noemen we 'static files'. Die static bestanden zijn bijvoorbeeld css, afbeeldingen en javscript. Om de browser toegang te krijgen aan de statische bestanden moet je aangeven welke bestand publiek zijn die zet je in de public bestand map.
+
+#### Stappen
+- Directory 'public' maken
+- Daarin je stylesheets, afbeeldingen en scripts plaatsen.
+-Express built-in Middleware gebruiken om die static files publiek te maken;
 
 Je gebruikt static middleware van express; `express.static()` 
 `app.use( express.static('public'))` Dit betekent dat als ik een public bestand map maak alle bestanden daarin wordt beschikbaar als static files.
 
-
-
-Bronnen:
-[Node Js Crash course - Middleware](https://youtu.be/_GJKAs7A0_4)
