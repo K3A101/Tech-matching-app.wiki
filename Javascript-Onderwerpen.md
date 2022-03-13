@@ -85,6 +85,8 @@ icon.addEventListener('click', e => {
 })
 ```
 
+### Color thief API
+Met deze APi kun je een kleurpallette uit een afbeelding halen. In de documentatie waren er verschillende manieren hoe je het kon implementeren. Ik heb gebruikt gemaakt van de color thief documentatie. Jammer genoeg kon ik niet verder met dit API, omdat de packages defect zijn. 
 
 Bronnen:
 - [MDN Mozilla Web API's](https://developer.mozilla.org/en-US/docs/Web/API)
