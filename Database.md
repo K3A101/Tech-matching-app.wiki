@@ -1,8 +1,8 @@
 # Database
 ## Inhoudsopgave
-- [Mongodb]()
-- [Van server naar Database]()
-- [Database voor mijn 'feature']()
+- [Mongodb](https://github.com/K3A101/Tech-matching-app/wiki/Database#mongodb)
+- [Van server naar Database](https://github.com/K3A101/Tech-matching-app/wiki/Database#van-server-naar-database)
+- [Database voor mijn 'feature'](https://github.com/K3A101/Tech-matching-app/wiki/Database#database-verbinden-in-de-nodejs-en-compass)
 
 ---
 # MongoDB
@@ -67,6 +67,7 @@ Documents bestaat uit een array van object met waarde. Het is geschreven als een
         "beschrijving": "T'Challa, heir to the hidden but advanced kingdom of Wakanda, must step forward to lead his people into a new future and must confront a challenger from his country's past."
 }]
 ```
+---
 
 ### Database verbinden in de node.js en Compass 
 Om een connectie te maken met je database moest ik een aantal stappen nemen. 
@@ -101,11 +102,14 @@ mongodb+srv://<username>:<password>@clusternaam.dk291.mongodb.net/myFirstDatabas
 ```
 Dit connectie string heb ik in mijn env.bestand geplaatst.
 
+---
 
 #### Connecties in  Mongo Compass
 ![Database gegevens](https://github.com/K3A101/Tech-matching-app/blob/main/assets/new-connection-gui.png)
 Om de database te verbinden in de GUI, heb ik de string gekopieerd en dan op connect geklikt. Dan krijg een overzicht van al mijn databases en collections die ik heb gemaakt. Hier al heb ik de data die in de server waren geplaast in Mongo DB. Hier ziet u een voorbeeld van de gegevens die opgeslagen zijn in de collection. 
 ![Collection document](https://github.com/K3A101/Tech-matching-app/blob/main/assets/gegevens-db.png)
+
+
 
 ##### Data importeren in Mongodb Compass
 Om de data te importeren heb ik de dynamische data uit mijn server gehaald en binnen een match.json bestand geplaatst. Via de GUI kon ik een bestand importeren en ik heb de json uit windows explorer gekozen. En al die data komen in de database terecht. 
