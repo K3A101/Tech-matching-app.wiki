@@ -48,16 +48,19 @@ Er zijn drie manieren waar ik version control van git  kan doen:
 
 #### Text Editor
 ![Visual Studio code](https://github.com/K3A101/Tech-matching-app/blob/main/assets/visual-studio-code.png)
+
 Ik werk grotendeels in mijn **text editor**, visual studio code. Want daar  staan alle bestanden van mijn applicatie. Het is daar voor mij overzichtelijker. In  Visual studio code heb je een built in terminal, met al mijn geinstalleerde CLI's. Dus dan gebruikt ik de CLI ook als het moet. 
 
 Ik gebruikt de terminal UBUNTU/WSL. Verder heb ik in visual studio code ingelogd met mijn github account, zodat ik alle commits makelijk kan pushen in mijn repository. En je krijg te zien wat is verandert, welke bestanden untracked zijn en welke bestanden staged zijn om gepushed te worden. Het is handig wanneer je heel veel dingen hebt verandert in de repository. En belangrijk ik heb de interface gezoomd want ik kan die codes niet zien :smile:.
 
 ### GUI
 ![Github Desktop](https://github.com/K3A101/Tech-matching-app/blob/main/assets/github-desktop.png)
+
 De **Github desktop** gebruikt ik, om repository te clonen en verwijderen in een lokaal bestand map. Ik moet alleen een URL hebben. Ik vind het efficienter dan alles in de terminal te doen. 
 
 ### CLI
 ![Command Line Interface](https://github.com/K3A101/Tech-matching-app/blob/main/assets/navigatie-naar-repo.png)
+
 Ik heb windows dus ik moest veel doen voordat ik de juiste terminal  kon gebruiken. Ik gebruikt **de terminal** als ik de lokale repository moet starten met `git init`. Verder navigeer ik  mijn computer met de CLI, om de commands te leren. En wanneer ik kleine verandering maakt, gebruik ik de commands om die bestanden in github repository te plaatsen. 
 
 
