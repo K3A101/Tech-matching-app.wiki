@@ -4,10 +4,10 @@ Ik gebruikt visual studio code. Ik had ooit atom geïnstalleerd, maar er werd la
 Als opdracht heb ik onderzoek gedaan naar development tools om mijn text editor te aanpassen om beter te kunnen coderen.
 
 Wat heb ik onderzocht zijn:
-- [Kleur themas voor de text editor]()
-- [Bestand iconen]() 
-- [Extensies]() 
-- [settings.json]()
+- [Kleur themas voor de text editor](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#kleur-themas)
+- [Bestand iconen](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#bestand-iconen) 
+- [Extensies](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#extensies) 
+- [settings.json](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#settingjson)
 
 --- 
 
@@ -27,7 +27,7 @@ De thema die ik heb geinstalleerd zijn:
 
 ---
 ## Bestand iconen 
-![File Icon theme](../assets/file-icon-theme.png)
+![File Icon theme](https://github.com/K3A101/Tech-matching-app/blob/main/assets/file-icon-theme.png)
 
 Ik heb bestand iconen ingezet om, het overzichtelijk en mooier te maken. De standaard icoon thema van VS code is niet slecht. Ik heb de iconen geïnstalleerd in de extensies marketplace. De extensie heet **material icon theme**.
 
