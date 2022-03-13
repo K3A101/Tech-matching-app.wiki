@@ -1,10 +1,10 @@
 # CLI
 ## Inhoudsopgave
-- [Command line interface]()
-- [Commando's]()
-- [Github lokaal beheren met CLI]()
-- [CLI met express.js en Node.js]()
-- [Terminal Opmaken]()
+- [Command line interface](https://github.com/K3A101/Tech-matching-app/wiki/Command-Line-Interface#command-line-interface)
+- [Commando's](https://github.com/K3A101/Tech-matching-app/wiki/Command-Line-Interface#commandos-om-file-systeem-windows-explorer-te-navigeren)
+- [Github lokaal beheren met CLI](https://github.com/K3A101/Tech-matching-app/wiki/Command-Line-Interface#github-lokaal-beheren-met-cli)
+- [CLI met express.js en Node.js](https://github.com/K3A101/Tech-matching-app/wiki/Command-Line-Interface#cli-met-expressjs-en-node-js)
+- [Terminal Opmaken](https://github.com/K3A101/Tech-matching-app/wiki/Command-Line-Interface#terminal-opmaken)
 ---
 # Command Line Interface
 
@@ -75,7 +75,7 @@ Een belangrijke onderdeel van het Cli is Github lokaal beheren met de terminal. 
 - `git config --global.user "gebruikersnaam"`: Mijn github gebruikersnaam invoeren.  
 - `git config --global.email "mijnemail@gmail.com"`: Mijn github email invoeren.
 
-Voor meer over commands te lezen moet u verder gaan naar [Git Strategie]().
+Voor meer over commands te lezen moet u verder gaan naar [Git Strategie](https://github.com/K3A101/Tech-matching-app/wiki/Git-strategie-en-version-control).
 
 ---
 ## CLI met Expressjs en Node Js 
@@ -90,6 +90,6 @@ Voor de backend heb ik de cli gebruikt om de server te starten en verversen. De 
 Ik heb onderzocht dat je de terminal kan opmaken voor een betere werkflow. Voor mij hoeft het eigenlijk niet, ik werk niet veel met de terminal alleen voor version control. Ik vind de standaard layout van de CLI prima. Wat belangrijk is dat het doet wat het moet doen. 
 Maar aan de andere kant heb ik wel de achtergrond van GIT cli doorzichter gemaakt. Zodat ik de programma daar achter zien.
 
-![Transparante achtergrond van CLI](../assets/cli-opmaak.png)
+![Transparante achtergrond van CLI](https://github.com/K3A101/Tech-matching-app/blob/main/assets/cli-opmaak.png)
 
 
