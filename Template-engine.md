@@ -1,12 +1,12 @@
 # Template engine - EJS
 
 ## Inhoudsopgave
-- [Waarom ejs template engine]()
-- [EJs Template engine toevoegen in de server]()
-- [Dynamische data maken in de template engines]()
-- [Template engine Partials]()
-- [Belangrijke tags van ejs]()
-- []()
+- [Waarom ejs template engine](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine#waarom-ejs-template-engine)
+- [EJs Template engine toevoegen in de server](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine#ejs-template-engine-toevoegen-in-de-server)
+- [Dynamische data maken in de template engines](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine#dynamische-data-maken-in-de-template-engines)
+- [Template engine Partials](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine#template-engine-partials)
+- [Belangrijke tags van ejs](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine#belangrijke-tags-van-ejs)
+- [Serve static files](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine#serve-static-file)
 
 ---
 
