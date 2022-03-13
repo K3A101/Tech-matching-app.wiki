@@ -4,10 +4,10 @@ Ik gebruikt visual studio code. Ik had ooit atom geïnstalleerd, maar er werd la
 Als opdracht heb ik onderzoek gedaan naar development tools om mijn text editor te aanpassen om beter te kunnen coderen.
 
 Wat heb ik onderzocht zijn:
-- [Kleur themas voor de text editor](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#kleur-themas)
-- [Bestand iconen](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#bestand-iconen) 
-- [Extensies](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#extensies) 
-- [settings.json](https://github.com/K3A101/Tech-matching-app/wiki/Dev-environment#settingjson)
+- [Kleur themas voor de text editor]()
+- [Bestand iconen]() 
+- [Extensies]() 
+- [settings.json]()
 
 --- 
 
@@ -27,7 +27,7 @@ De thema die ik heb geinstalleerd zijn:
 
 ---
 ## Bestand iconen 
-![File Icon theme](https://github.com/K3A101/Tech-matching-app/blob/main/assets/file-icon-theme.png)
+![File Icon theme](../assets/file-icon-theme.png)
 
 Ik heb bestand iconen ingezet om, het overzichtelijk en mooier te maken. De standaard icoon thema van VS code is niet slecht. Ik heb de iconen geïnstalleerd in de extensies marketplace. De extensie heet **material icon theme**.
 
@@ -45,6 +45,8 @@ Extensies zijn toevoegingen die je leven makkelijke kan maken. Sinds ik visual s
 - **Live server**: Met live server wordt je browsers automatische ververst als je iets aanpast. Dan hoef ik niet elke keer ctrl + r drukken. 
 - **Open in browser:** is een extension om de HTML pagina de openen in je browser met een shortcut. Ik vind het efficiënt zo. De short cut is ALT + B.
 - **Markdown preview enhanced**: Hiermee kan je een preview van de markdown zien. Ik heb dit geïnstalleerd, omdat ik de standaard preview van visual sudio code is moeilijk te vinden, en de shortcut is echt lang. De extensie komt met icoon boven aan de rechterkant dus het is makkelijk te vinden. 
+
+---
 
 ## Setting.json
 In mijn repository staat een .vscode bestand map. Nu staat die in de gitignore bestand. In de map is de setting.json bestand te vinden. Hiermee kun je handmatig jouw voorkeuren aanpassen. Je kan ook naar settingsgaan om de kleur thema te veranderen. Al de verandering komt in de setting.json te staan in de vormn van javascript. 
@@ -68,4 +70,7 @@ Hier is de inhoud van mijn setting.json:
 }
 }
 ```
-Alleen de eerste drie regels bergrijp ik.
+Mijn workbench icon theme heeft de extensie material icon theme geactiveers.
+Veder heb ik de Dracula color theme in mijn text editor geinstalleerd. 
+
+De file associations  en de emmet .includeLanguages heb ik uit stack-overflow gevonden. Hiermee zorgrt ik ervoor dat visual studio de ejs als een taal herkent. Zodat ik geen error wanneer ik de ejs `<% %>` tags gebruikt.
