@@ -1,7 +1,7 @@
 ## Inhoudsopgave
- - [Git strategie en version control]()
- - [Mijn strategie]()
- - [.gitignore]()
+ - [Git strategie en version control](https://github.com/K3A101/Tech-matching-app/wiki/Git-strategie-en-version-control#git-strategie-en-version-control)
+ - [Mijn strategie](https://github.com/K3A101/Tech-matching-app/wiki/Git-strategie-en-version-control#mijn-strategie)
+ - [.gitignore](https://github.com/K3A101/Tech-matching-app/wiki/Git-strategie-en-version-control#gitignore)
 ---
 
 # Git strategie en version control
