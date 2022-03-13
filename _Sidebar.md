@@ -13,7 +13,7 @@
 * [Command Line](https://github.com/K3A101/Tech-matching-app/wiki/Command-Line-Interface)
 * [Coding Principes](https://github.com/K3A101/Tech-matching-app/wiki/Coding-Principes)
 * [Linters en Formatters](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Deployment](https://github.com/K3A101/Tech-matching-app/wiki/Deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine)
