@@ -8,6 +8,7 @@
 - [Stylelint](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#stylelint) 
 - [Formatters](https://github.com/K3A101/Tech-matching-app/wiki/Linters-en-Formatters#formatters)
 
+
 ## Wat zijn Linters ?
 Linters zorgt ervoor dat je weinig kans om logische fouten te maken. Het bekijk de code voor bugs en errors (*syntax*).
 
@@ -78,7 +79,8 @@ module.exports = {
     }
 };
 ```
-
+## Eslint Commando's
+In de command interface kun je met eslint snelle verbetering toepassen in je code. Ik vond het echt een life saver. De command die ik heb gebruikt is een `npx eslint --fix`.Hiermee kunnen ik errors die ik niet begrijpt en vinden automatisch verandert. 
 ---
 
 ### Stylelint
@@ -109,3 +111,7 @@ In dezelfde website heb krijg je een link van [regels](https://stylelint.io/user
 
 ---
 ## Formatters
+
+### Beautify
+Een formatters  die ik heb gekozen is heet beautify. Het is vscode extensie die ik had geinstalleerd. De extensie zorgt ervoor dat alle code ordelijk onder elkaar wordt genested. Beautify werkt op alle bestanden zoals, css, html en javascript. 
+ 
