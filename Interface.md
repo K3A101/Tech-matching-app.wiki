@@ -1,11 +1,11 @@
 # Het interface van de applicatie
 
 ## Inhoudsopgave
-- [Wireflow]()
-- [Wireframe]()
-- [Applicatie Huisstijl]()
-- [HTML Pagina's]()
-- [CSS]()
+- [Wireflow](https://github.com/K3A101/Tech-matching-app/wiki/Interface#wireflow)
+- [Wireframe](https://github.com/K3A101/Tech-matching-app/wiki/Interface#wireframe)
+- [Applicatie Huisstijl](https://github.com/K3A101/Tech-matching-app/wiki/Interface#huisstijl-voor-de-matching-applicatie)
+- [HTML Pagina's](https://github.com/K3A101/Tech-matching-app/wiki/Interface#html-paginas)
+- [CSS](https://github.com/K3A101/Tech-matching-app/wiki/Interface#css)
 ---
 
 Ik heb voor mijn concept een wireframe gemaakt om te laten zien hoe de applicatie uitziet. Verder heb ik een flowchart in de wireframe toegepast om te laten zien hoe de gebruiker de applicatie kan gebruiken. 
