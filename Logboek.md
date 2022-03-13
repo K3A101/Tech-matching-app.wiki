@@ -4,8 +4,7 @@
 - [Week 3](https://github.com/K3A101/Tech-matching-app/wiki/Logboek#week-3)
 - [Week 4]()
 
-
-
+---
 
 ## Week 1 
 
@@ -26,7 +25,6 @@
 - Packages zoeken voor de feature.
 - server aangemaakt en dan dingen toevoegen
 - Packages runnen met node.js
-
 
 #### Boilerplate installeren
 - Installeren npm via terminal
@@ -90,7 +88,7 @@ Progessive enhacements zorgt ervoor dat de gebruikerservaring worden verhoogd. D
 #### **Youtube**
 
 
-![Youtube](https://github.com/K3A101/Tech-matching-app/raw/main/assets/youtube-hover.png)
+![Youtube](../assets/youtube-hover.png)
 
 Ik heb de voorbeeld van youtube gebruikt. Een voorbeeld van enhancement. In de homepagina van youtube kun je op de thumbnails van de videos, hoveren. De thumbanils wordt vergroot en er komt meer details erbij. Er word de property `transform: scale()` en de selector gebruikt. Wat nog gebeurt krijg je ook een gespeelde preview van de video. Zonder javascript werkt youtube prima.
 
@@ -98,7 +96,7 @@ Ik heb de voorbeeld van youtube gebruikt. Een voorbeeld van enhancement. In de h
 #### **DLO Brightspace**
 
 
-![DLO](https://github.com/K3A101/Tech-matching-app/raw/main/assets/dlo-brightspace.png)
+![DLO](../assets/dlo-brightspace.png)
 
 Een andere voorbeeld die ik had gezocht is dlo. Het is een informatie bron voor de vakken. Een enhancement die er wordt gebruikt, is dat alle vakken visueel te zien zijn als thumbnails. Ik heb javascript uitgeschakeld en DLO werk helemaal niet, ik zag alleen maar een witte scherm. Dus DLO is afhankelijk van Javascript om te werken. 
 
@@ -180,7 +178,7 @@ Voor de volgende opdracht ging ik opzoek naar licenties die er wordt gebruikt vo
 - ISC
 - Unlicense
 
-> Ik ga de license MIT gebruiken. Want het is veel gebruikt, het is een korte Terms and Condition. Verder wordt het gebruikt als een project npm packages bevat. Die ga ik aan de slag tijdens backend.
+> Ik heb de license MIT gebruikt. Want het is veel gebruikt, en heeft een kort en krachtige terms and conditions. Verder wordt het gebruikt als een project npm packages bevat. Die ga ik aan de slag tijdens backend.
 
 
 ---
@@ -194,14 +192,17 @@ Wat ik heb gedaan:
 - match-sorter - filteren
 - js-file downloader - to download files
 - clipboard.js - om dingen te kopieren
-- tooltip.
+- tooltip
+
+### Front end 
+- Html en css zetten in mijn applicatie
+
 
 ---
 
 # Week 3
 
 ## Project Tech
-
 
 - Scherm design gemaakt voor de HTML Pagina gemaakt
 - Leren over markdown en in de readme geschreven over de feature die ik ga uitwerken.
@@ -232,15 +233,18 @@ Als huiswerk heb ik een opdracht gedaan over de git version control en strategie
     rm -rf .git/modules/<submodulenaam>
     ```
 
+
+
 **HTML Paginas maken**
 - Home pagina met de matches 
 - Profiel pagina met overzicht van alle opgeslagen pagina's
 - Detail pagina van een opgeslagen match pagina 
 
+
 ## Back end
 - Ik heb theorie gelezen met de artikelen Introducing Express on MDN, Express Routing guide en using templates engine with Express. 
 - Ik hen videos gekeken over Routing en Express
-- Ik heb een server geschreven met express in [server.js](https://github.com/K3A101/Tech-matching-app/blob/main/server.js)
+- Ik heb een server geschreven met express in [server.js]()
 - Heb ik een paar routes gemaakt in mijn server voor de matching applicatie
 - Ik heb een error handling gemaakt
 - Public bestand map gemaakt om static files te serveren.
@@ -269,3 +273,29 @@ app.listen(port, () => {
 });
 
 ```
+
+---
+# Week 4
+## Project tech
+- Mijn dev Environment opgezet
+- kleur themas voor editor geinstalleerd 
+- file iconen themas geinstalleerd 
+- extensies geinstalleerd 
+- linters en formatters geinstalleerd 
+- Onderzoek gedaan naar linters en formatters 
+- Onderzoek gedaan naar build tools
+- Applicatie live gezet met Heroku
+- Code refactored
+
+## Backend 
+- theorie gelezen over HTTP
+- HTTP Status
+- verder gewerkt aan mijn template engine 
+- css toegevoed aan mijn html paginas
+- ik heb een formulier gemaakt waar je gegevens kan invoeren en wordt opgeslagen in de server. 
+- Mongodb verbonden met de applicatie
+
+## Front-end
+- Proberen het web api in mijn applicatie toe te voegen
+- Javascript onderwerpen gelezen
+- Coding Principes toegepast
