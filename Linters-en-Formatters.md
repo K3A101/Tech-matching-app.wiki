@@ -81,7 +81,8 @@ module.exports = {
 ```
 ## Eslint Commando's
 
-In de command interface kun je met eslint snelle verbetering toepassen in je code. Ik vond het echt een life saver. De command die ik heb gebruikt is een `npx eslint --fix`.Hiermee kunnen ik errors die ik niet begrijpt en vinden automatisch verandert. 
+In de command interface kun je met eslint snelle verbetering toepassen in je code. Ik vond het echt een life saver. De command die ik heb gebruikt is een `npx eslint --fix`. Hiermee kan ik errors die ik niet begrijpt en vinden automatisch verandert. 
+
 ---
 
 ### Stylelint
