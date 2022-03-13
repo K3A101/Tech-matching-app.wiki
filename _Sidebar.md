@@ -17,7 +17,7 @@
 
 ## Server-side
 * [Templating engine](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Database structure](https://github.com/K3A101/Tech-matching-app/wiki/Database)
 * [Opbouw Applicatie](https://github.com/K3A101/Tech-matching-app/wiki/Opbouw)
 
 ## Client-side
