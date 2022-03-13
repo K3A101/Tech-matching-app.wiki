@@ -28,4 +28,4 @@
 ## Meta 
 * [Feedback](https://github.com/K3A101/Tech-matching-app/wiki/Feedback)
 * [Logboek](https://github.com/K3A101/Tech-matching-app/wiki/Logboek)
-* [Bronnen](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Bronnen](https://github.com/K3A101/Tech-matching-app/wiki/Bronnenlijst)
