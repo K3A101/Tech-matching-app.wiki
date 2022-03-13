@@ -19,10 +19,10 @@ Voor het eerste gedeelte van project tech moet ik een feature voor de matching a
 ### Mindmap
 Ik heb een lofi mind map gemaakt, om ideeën te genereren. Hier is een betere versie van de mindmap. Ik wilde in de richting van kunst gaan. Waar de gebruikers iets zoekt om te tekenen. Een voorbeeld hier is Pinterest of behance.
 
-![Mindmap schets](../assets/mindmap.jpg)
+![Mindmap schets](https://github.com/K3A101/Tech-matching-app/blob/main/assets/mindmap.jpg)
 
 Hier is een digitale versie van de mind map.
-![Mindmap-Digitale-Versie](../assets/hifi-mindmap.jpg)
+![Mindmap-Digitale-Versie](https://github.com/K3A101/Tech-matching-app/blob/main/assets/hifi-mindmap.jpg)
 
 
 ### Idee - Inspiratie om jurken te tekenen
@@ -33,7 +33,7 @@ Het doelgroep die ik wil gaan focussen zijn jonge kunstenaars die op zoek zijn  
 > Doelgroep: Jonge zelf geleerd kunstenaars die naar inspiratie zoekt om te tekenen.
 
 ### Moodboard: Inspiratie voor het concept
-![Inspiration-wall](../assets/inspiration-wall.jpg)
+![Inspiration-wall](https://github.com/K3A101/Tech-matching-app/blob/main/assets/inspiration-wall.jpg)
 
 ### Concurrentie
 Ik ging op zoek naar bestaande digitale producten die lijkt op mij eigen concept. De vraag die mij had geholpen is, wat doet een artiest om iets te tekenen, om inspiratie op te doen voor het tekenen. Het bekende websites hiervoor zijn:
