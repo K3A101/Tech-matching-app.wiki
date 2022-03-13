@@ -18,7 +18,7 @@
 ## Server-side
 * [Templating engine](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine)
 * [Database structure](https://github.com/K3A101/Tech-matching-app/wiki/Database)
-* [Opbouw Applicatie](https://github.com/K3A101/Tech-matching-app/wiki/Opbouw)
+* [Opbouw Applicatie](https://github.com/K3A101/Tech-matching-app/wiki/Opbouw-Applicatie)
 
 ## Client-side
 * [JavaScript onderwerpen](https://github.com/K3A101/Tech-matching-app/wiki/Javascript-Onderwerpen)
