@@ -43,12 +43,19 @@ Het was de tijd om mijn wireframe om te zetten, in html paginas. Voor backend he
 Om het makkelijk voor mezelf te maken heb ik alles op een normale html en css bestand samengesteld en dan gekopieerd in de ejs template engine. Meer over ejs template engine [lees hier](https://github.com/K3A101/Tech-matching-app/wiki/Template-engine). Ik heb drie pagina's gemaakt  uit de wireflow die noodzakelijk zijn voor de functionaliteit. Voor de functionaliteit is er een **formulier pagina** nodig waar de gebruiker voorkeuren kan kiezen. Een **homepagina** waar de resultaten getoond worden. En een **gebruikers profielpagina** met de opgeslagen matches van de gebruiker.
 
 ### Formulier pagina
+Dit is de formulierpagina waar de gebruiker voorkeur voor de jurk kan kiezen. Hier kan de gebruiker op basis van kleur en type filtreren. Dus als de gebruiker de 'gebruik voorkeur'  knop klikt, dan krijg de gebruiker aantal resultaten op basis van wat ze in de formulier had gekozen. Voor nu kan je niks zien omdat er is geen maches vinden. Ik wil nog een bericht geven van er is geen matches gevonden.
+
 ![Formulier](https://github.com/K3A101/Tech-matching-app/blob/main/assets/homepagina-matching-applicatie.png)
 
 ### Home pagina / Resultaten pagina 
+
+Bij de resultaten pagina heb ik matches opgemaakt als  thumbnails. Je kan de afbeelding in de profielpagina opslaan, verwijderen en downloaden. Daar ligt mijn focus niet, het gewoon als decoratie. Onderaan staat de maker van deze match, de publicatiedatum en de beschrijving van de afbeelding. Voor deze informatie had ik een ander formulier nodig. Uiteindelijk kun je kleur uit de afbeelding halen. Ik heb hiervoor de `input [type ="color"]`gebruikt. Maar ik heb ook de eyedropper web api gebruikt, het ook hetzelfde maar er is geen output, die moet nog   verder uitwerken. 
+
 ![Homepagina](https://github.com/K3A101/Tech-matching-app/blob/main/assets/matches.png)
 
 ### Profiel pagina
+
+Het Profielpagina heeft geen waarde voor mijn functionaliteit. Volgens mij wireframe kan de gebruiker zich inloggen en matches opslaan. In je profiel staat alleen de foto van de afbeelding, maar om de details te zien moet u op de foto klikken. Ik heb de detailpagina van de repository verwijdert.
 ![Gebruikers profiel pagina](https://github.com/K3A101/Tech-matching-app/blob/main/assets/profiel-pagina.png)
 
 
