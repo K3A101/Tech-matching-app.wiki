@@ -32,7 +32,13 @@ Het doelgroep die ik wil gaan focussen zijn jonge kunstenaars die op zoek zijn  
 
 > Doelgroep: Jonge zelf geleerd kunstenaars die naar inspiratie zoekt om te tekenen.
 
-### Moodboard: Inspiratie voor het concept
+### Inspiration Wall: Inspiratie voor het concept
+Ik heb een inspiration wall gemaakt om beeld te krijgen wat ik wil bouwen. Dit help mij hoe ik de applicatie wil vormgeven. 
+
+#### Wat ik had uitgehaald:
+- Wie de doelgroep zou zijn 
+- Hoe de layout van matching applicatie eruit ziet.
+
 ![Inspiration-wall](https://github.com/K3A101/Tech-matching-app/blob/main/assets/inspiration-wall.jpg)
 
 ### Concurrentie
