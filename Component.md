@@ -7,7 +7,7 @@
 - [HTML](https://github.com/K3A101/Tech-matching-app/wiki/Component#html-paginas)
 - [CSS](https://github.com/K3A101/Tech-matching-app/wiki/Component#css)
 - [Javascript](https://github.com/K3A101/Tech-matching-app/wiki/Component#javascript)
-- [Formulier validatie enhancement]()
+- [Formulier validatie enhancement](https://github.com/K3A101/Tech-matching-app/wiki/Component#form-validatie-enhancement)
 
 ---
 
