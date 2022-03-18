@@ -1,12 +1,12 @@
 # Component
 
 ## Inhoudsopgave
-- [Progressive enhancement]()
-- [Feature]()
-- [Web Api's]()
-- [HTML]()
-- [CSS]()
-- [Javascript]()
+- [Progressive enhancement](https://github.com/K3A101/Tech-matching-app/wiki/Component#progressive-enhancement)
+- [Feature](https://github.com/K3A101/Tech-matching-app/wiki/Component#concept)
+- [Web Api's](https://github.com/K3A101/Tech-matching-app/wiki/Component#web-apis)
+- [HTML](https://github.com/K3A101/Tech-matching-app/wiki/Component#html-paginas)
+- [CSS](https://github.com/K3A101/Tech-matching-app/wiki/Component#css)
+- [Javascript](https://github.com/K3A101/Tech-matching-app/wiki/Component#javascript)
 - [Formulier validatie enhancement]()
 
 ---
@@ -286,7 +286,7 @@ function zichtbaarMaken() {
 hamburgerMenu.addEventListener("click", zichtbaarMaken);
 ```
 
-### Form validatie 
+# Form validatie 
 Uiteindelijk heb ik Formulier validatie API als progressive enhancement gebruikt. Dus gebruiker krijgt een afbeelding wanneer ze de formulier proberen te indienen zonder in te vullen. Ook krijg de gebruiker een bericht wanneer die niet de aantal karakters heeft voldoen. 
 
 Zonder javascript kan de form validatie terugvallen met HTML en CSS onder de `:invalid`, `:valid` en `:required` psuedo classess in css. 
