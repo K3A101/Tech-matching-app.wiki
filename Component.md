@@ -286,7 +286,7 @@ function zichtbaarMaken() {
 hamburgerMenu.addEventListener("click", zichtbaarMaken);
 ```
 
-# Form validatie 
+# Form validatie (enhancement)
 Uiteindelijk heb ik Formulier validatie API als progressive enhancement gebruikt. Dus gebruiker krijgt een afbeelding wanneer ze de formulier proberen te indienen zonder in te vullen. Ook krijg de gebruiker een bericht wanneer die niet de aantal karakters heeft voldoen. 
 
 Zonder javascript kan de form validatie terugvallen met HTML en CSS onder de `:invalid`, `:valid` en `:required` psuedo classess in css. 
